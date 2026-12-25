@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" preserveAspectRatio="xMidYMid slice">
+  <filter id="paper">
+    <feTurbulence baseFrequency=".54" numOctaves="3" stitchTiles="stitch"/>
+  </filter>
+  <path fill="#ffe5bf" d="M0 0h800v220H0z"/>
+  <circle cx="531" cy="100" r="74" fill="#f65d2c"/>
+  <path fill="#efa262" d="M0 68Q100 19 248 92T511 122T800 40V220H0"/>
+  <path fill="#cc5027" d="M0 95Q93 55 272 138T605 118T800 77V220H0"/>
+  <path fill="#384c43" d="M0 179Q130 101 339 168T654 142T800 93V220H0"/>
+  <path fill="#142f2b" d="M0 132Q80 123 221 180T565 182T800 162V220H0"/>
+  <path filter="url(#paper)" opacity=".24" d="M0 0h800v220H0z"/>
+</svg>

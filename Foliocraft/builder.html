@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Builder | FolioCraft</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/builder.js" defer></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="index.html"><img src="assets/mark.svg" alt="">FolioCraft</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="builder.html" aria-current="page">Builder</a>
+      <a href="preview.html">Preview</a>
+    </nav>
+  </header>
+
+  <main class="workspace">
+    <p class="eyebrow">Builder</p>
+    <h1>Tell your story.</h1>
+    <p class="lead">All four fields are required. Save to see your portfolio.</p>
+    <form>
+      <label>Full name
+        <input name="name" required maxlength="80" placeholder="Mira Kapoor" autocomplete="name">
+      </label>
+      <label>Profession
+        <input name="profession" required maxlength="100" placeholder="Product Designer">
+      </label>
+      <label class="wide">Introduction
+        <textarea name="intro" required rows="4" maxlength="600" placeholder="What do you do and what inspires you?"></textarea>
+      </label>
+      <label class="wide">Education
+        <textarea name="education" required rows="2" maxlength="300" placeholder="Degree, institution and graduation year"></textarea>
+      </label>
+      <div class="wide">
+        <p id="error" role="alert"></p>
+        <button class="button">Save &amp; preview <span aria-hidden="true">→</span></button>
+        <p class="note">Saving replaces the previous portfolio in this browser.</p>
+      </div>
+    </form>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 FolioCraft</span>
+    <span>JIT ACM · 15 Days Dev Challenge 2026</span>
+  </footer>
+</body>
+</html>
